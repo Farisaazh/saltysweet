@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Saltbread & Mochi | Rasa Rumahan, Buatan Tangan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Gradient Orbs Background -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"><img src="assets/logo-salty-sweet.jpeg" alt="Salt !Sweet Logo" loading="lazy"></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#produk">Produk</a></li>
+      <li><a href="#promo">Promo</a></li>
+      <li><a href="#tentang">Tentang</a></li>
+    </ul>
+    <a href="#order" class="cart-link">🛒</a>
+    <div class="burger">
+      <div class="line1"></div>
+      <div class="line2"></div>
+      <div class="line3"></div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <span class="brand-tag">bakery</span>
+        <h1>Saltbread & Mochi</h1>
+        <p class="hero-sub">Rasa rumahan yang bikin nagih, langsung ke meja mu.</p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn-primary">Lihat Produk</a>
+          <a href="#order" class="btn-outline">Pesan Sekarang</a>
+        </div>
+      </div>
+      <div class="hero-img reveal">
+        <img src="assets/Pajangan Roti Hangat di Bawah Sinar Matahari.png" alt="Pajangan Roti Hangat di Bawah Sinar Matahari" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <!-- Produk -->
+  <section id="produk" class="produk">
+    <div class="container">
+      <h2 class="section-title">Produk <span class="section-accent">Kami</span></h2>
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">Semua</button>
+        <button class="filter-btn" data-filter="saltbread">Saltbread</button>
+        <button class="filter-btn" data-filter="mochi">Mochi</button>
+      </div>
+      <div class="product-grid reveal" id="product-grid"></div>
+    </div>
+  </section>
+
+  <!-- Promo 30% -->
+  <section id="promo" class="promo">
+    <div class="promo-bg reveal">
+      <div class="container promo-content">
+        <span class="promo-badge">Diskon Spesial</span>
+        <h2 class="promo-title">30% <span class="promo-accent">OFF</span></h2>
+        <p class="promo-desc">Diskon 30% untuk semua saltbread & mochi minggu ini. Jangan lewatkan!</p>
+        <a href="#order" class="btn-primary">Pesan Sekarang</a>
+      </div>
+      <div class="promo-img">
+        <img src="assets/saltbread-hero.jpeg" alt="Promo Saltbread & Mochi" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Tentang -->
+  <section id="tentang" class="tentang">
+    <div class="container tentang-content reveal">
+      <div class="tentang-img">
+        <img src="assets/logo-salty-sweet.jpeg" alt="Logo Salt !Sweet" loading="lazy">
+      </div>
+      <div class="tentang-text">
+        <h2 class="section-title">Tentang <span class="section-accent">Kami</span></h2>
+        <p>Selamat datang di <strong>Saltbread & Mochi</strong>. Kami mencintai camilan yang hangat, lembut, dan membuat siapa pun yang mencobanya tersenyum.</p>
+        <p>Setiap saltbread dan mochi kami buat dengan bahan pilih, proses panggang matang sempurna, dan tanpa bahan pengawet. Cocok untuk teman ngopi sore, hadiah untuk orang terdekat, atau camilan keluarga di rumah.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/logo-salty-sweet.jpeg" alt="Logo" class="footer-logo">
+        <div class="footer-name">Saltbread & Mochi</div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-group">
+          <span class="footer-group-title">Menu</span>
+          <a href="#produk">Saltbread</a>
+          <a href="#produk">Mochi</a>
+          <a href="#promo">Promo</a>
+        </div>
+        <div class="footer-group">
+          <span class="footer-group-title">Layanan</span>
+          <a href="https://wa.me/6281958100315" target="_blank">Pesan Online</a>
+          <a href="#tentang">Tentang Kami</a>
+        </div>
+        <div class="footer-group">
+          <span class="footer-group-title">Kontak</span>
+          <a href="https://wa.me/6281958100315" target="_blank">WhatsApp</a>
+          <a href="mailto:10090323107@unisba.ac.id">10090323107@unisba.ac.id</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Saltbread & Mochi. Dibuat dengan ❤️ untuk sayang.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

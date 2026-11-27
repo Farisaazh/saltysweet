@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order | Saltbread & Mochi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="order.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo"><img src="assets/logo-salty-sweet.jpeg" alt="Salt !Sweet Logo"></div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#produk">Produk</a></li>
+      <li><a href="index.html#tentang">Tentang</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-container">
+      <div class="hero-text">
+        <span class="brand-tag">Order Online</span>
+        <h1>Pesan <span class="section-accent">Kue Kami</span></h1>
+        <p class="hero-sub">Pilih varian & jumlah, checkout via WhatsApp.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Section -->
+  <section class="order-section">
+    <div class="container">
+      <div class="order-wrapper">
+        <!-- Product List -->
+        <div class="product-list">
+          <h2 class="section-title">Menu <span class="section-accent">Tersedia</span></h2>
+          <div class="product-grid reveal" id="product-grid"></div>
+        </div>
+
+        <!-- Cart Sidebar -->
+        <div class="cart-sidebar reveal">
+          <div class="cart-header">
+            <h2>Keranjang <span id="cart-count" class="cart-count">0</span></h2>
+            <button class="btn-clear" id="btn-clear">Hapus Semua</button>
+          </div>
+          <div class="cart-items" id="cart-items">
+            <!-- Cart items diisi oleh JS -->
+          </div>
+          <div class="cart-footer">
+            <div class="cart-total">
+              <span>Total:</span>
+              <span id="cart-total-price" class="cart-total-price">Rp 0</span>
+            </div>
+            <button class="btn-checkout" id="btn-checkout" disabled>Checkout via WhatsApp</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <img src="assets/logo-salty-sweet.jpeg" alt="Logo" class="footer-logo">
+        <div class="footer-name">Saltbread & Mochi</div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-group">
+          <span class="footer-group-title">Menu</span>
+          <a href="index.html#produk">Saltbread</a>
+          <a href="index.html#produk">Mochi</a>
+          <a href="index.html#promo">Promo</a>
+        </div>
+        <div class="footer-group">
+          <span class="footer-group-title">Layanan</span>
+          <a href="index.html#order">Pesan Online</a>
+          <a href="index.html#tentang">Tentang Kami</a>
+        </div>
+        <div class="footer-group">
+          <span class="footer-group-title">Kontak</span>
+          <a href="https://wa.me/6281958100315" target="_blank">WhatsApp</a>
+          <a href="mailto:10090323107@unisba.ac.id">10090323107@unisba.ac.id</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Saltbread & Mochi. Dibuat dengan ❤️ untuk sayang.</p>
+    </div>
+  </footer>
+
+  <script src="order.js"></script>
+</body>
+</html>
